@@ -1,6 +1,6 @@
 # Cancha Brava · Descargas
 
-En este partido cinco contra cinco controlas a un solo futbolista o al arquero. La cámara te sigue desde atrás y la pelota rebota en las paredes de la cancha. Demo contra bots.
+En este partido cinco contra cinco controlas al futbolista más cercano a la pelota o al arquero. La cámara te sigue desde atrás y la pelota rebota en las paredes de la cancha. Demo contra bots, con un modo aparte de técnicas especiales y su entrenamiento.
 
 Un juego de **Miguel Ángel Luna Flores**.
 
